@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning **Java , Spring Boot, AI & ML**.
 - 👨‍💻 All of my projects are available at https://portfolio-hosting-sage.vercel.app/
-- 💬 Ask me about web development , Java , AI&ML.
+- 💬 Ask me about **web development , Java , AI&ML**.
 - 📫 How to reach me deepikakr2406@gmail.com 
 - ⚡ Fun fact:  Curious about how technology works.
 
