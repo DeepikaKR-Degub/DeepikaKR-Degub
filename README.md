@@ -5,7 +5,7 @@
     <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width ="600" </p>
 
 - 🌱 I’m currently learning **Java , Spring Boot, AI & ML**.
-- 👨‍💻 All of my projects are available at https://portfolio-hosting-sage.vercel.app/
+- 👨‍💻 All of my projects are available at https://dskrportfolio.netlify.app
 - 💬 Ask me about **web development , Java , AI&ML**.
 - 📫 How to reach me deepikakr2406@gmail.com 
 - ⚡ Fun fact:  Curious about how technology works.
